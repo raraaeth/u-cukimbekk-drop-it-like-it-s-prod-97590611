@@ -3,6 +3,10 @@
 
 Output directory resolution: MAKEFUN_OUTPUT_DIR, then OUTPUT_DIR,
 then /output. Writes the text as UTF-8 bytes with no trailing newline.
+
+Per the kit RULES, the entry must be a single line of 1-280 characters
+and entry.txt must end exactly at the final character, with no trailing
+newline. This script performs no other transformation on the text.
 """
 
 import os
